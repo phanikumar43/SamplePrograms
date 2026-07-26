@@ -1,1 +1,1 @@
-# Sample-Programs
+# SamplePrograms
